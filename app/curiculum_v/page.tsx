@@ -39,11 +39,11 @@ const cv: Cv = {
   title: "Electrical Engineering Student",
   availability: "Available for a 30-day internship · 12 April – 29 May",
   contact: {
-    phone: "+32 493 42 11 12",
-    email: "dauphin.benoit.fr@gmail.com",
+    phone: "0984352",
+    email: "c'estmonmail@mail.com",
     linkedin: "", // colle ici l'URL de ton profil LinkedIn
-    location: "Sombreffe, Belgium",
-    extra: "Driving licence (since 12/2025)",
+    location: "Belgium",
+    extra: "Driving licence",
   },
   profile:
     "Third-year industrial engineering student (electrical engineering specialisation) at ECAM, looking for a 30-day internship in an electronics company. Hands-on experience in PCB design with Altium Designer and in microcontroller programming. Quick learner, comfortable working in a team in a professional environment.",
