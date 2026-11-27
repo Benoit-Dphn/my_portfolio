@@ -16,7 +16,6 @@ interface Entry {
 interface Cv {
   name: string;
   title: string;
-  availability: string;
   contact: {
     phone: string;
     email: string;
@@ -37,7 +36,6 @@ interface Cv {
 const cv: Cv = {
   name: "Benoît Dauphin",
   title: "Electrical Engineering Student",
-  availability: "Available for a 30-day internship · 12 April – 29 May",
   contact: {
     phone: "0984352",
     email: "c'estmonmail@mail.com",
@@ -211,7 +209,6 @@ export default function CvPage() {
         <div className="hero-inner">
           <h1>{cv.name}</h1>
           <p className="role">{cv.title}</p>
-          <p className="avail">{cv.availability}</p>
           <ul className="contact">
             {contactItems.map((i) => (
               <li key={i.label}>
